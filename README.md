@@ -1,5 +1,5 @@
 # Dispersal-pathways_landscape-configuration_multi-layer-networks
-This repository contain codes to generate data and figures for the manuscript entitled "Dispersal pathways and landscape configuration shape critical transitions in multi-layer ecological networks"
+This repository contains codes to generate data and figures for the manuscript entitled "Dispersal pathways and landscape configuration shape critical transitions in multi-layer ecological networks"
 
 The code uses these tools
 
@@ -9,7 +9,7 @@ The code uses these tools
 
 ## Files/ codes description
 
-The file `main.m` runs the simulation that setsup the model and calls other files. In the file `main.m` there are two user options:
+The file `main.m` runs the simulation that sets up the model and calls other files. In the file `main.m` there are two user options:
 
 - `'figures'` (default): plots Figs. 2-5 from the results stored in `data/`
 - `'full'`: repeats all simulations, overwrites the files in `data/` and then plots the figures
