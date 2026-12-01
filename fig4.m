@@ -65,8 +65,8 @@ for it = 1:3
     h(it) = scatter(ax,x,y,60,col(it,:),'filled','MarkerFaceAlpha',0.72, ...
         'MarkerEdgeColor','w','LineWidth',0.4);
     fit_line(ax,x,y,col(it,:),'--')
-    xAll = [xAll; x(:)]; %#ok<AGROW>
-    yAll = [yAll; y(:)]; %#ok<AGROW>
+    xAll = [xAll; x(:)]; 
+    yAll = [yAll; y(:)];
 end
 fit_line(ax,xAll,yAll,[0 0 0],'-')
 c = corrcoef(xAll,yAll);
