@@ -30,3 +30,7 @@ Wherever topology is a dimension, the order is grid, random, scale-free.
 The grid values (`W`, `epsv`, `Dv`, `epsMap`, `DMap`, `epsCurve`, `DCurve`) are stored in the same files. `NaN` marks cases where a quantity is not defined, for example where no vegetated state exists.
 
 Networks and perturbed patches are generated from fixed random seeds (`par.seed`), so every run uses the same ones.
+
+## Licence
+
+Code: MIT licence (see `LICENSE`). Data (files in `data/`): CC BY 4.0.
