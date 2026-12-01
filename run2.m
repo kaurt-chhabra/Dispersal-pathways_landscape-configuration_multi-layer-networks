@@ -41,7 +41,7 @@ save(fullfile(dataDir,'fig2_data.mat'),'W','epsv','Dv','Xdeg','Xres')
 end
 
 function z = settle(rhs,z0,opts)
-% integrate until |dz/dt| < 1e-6, doubling the time span if needed (at most t = 60000)
+
 z = z0;
 t0 = 0;
 T = 6000;
