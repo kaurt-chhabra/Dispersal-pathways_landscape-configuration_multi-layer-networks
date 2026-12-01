@@ -71,7 +71,7 @@ if any(real(mu) >= 0)
     return
 end
 c = Q\eta0;
-G = Q.'*Q;                       % transpose without conjugation
+G = Q.'*Q;                       
 P = -G./(mu + mu.');
 V = real(c.'*P*c)/n2;
 end
