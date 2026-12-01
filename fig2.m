@@ -54,7 +54,7 @@ save_figure(fig,figDir,'Fig2')
 end
 
 function data_arrow(fig,ax,from,to)
-% arrow given in data coordinates of ax
+
 p = ax.Position;
 fx = @(x) p(1) + p(3)*(x - ax.XLim(1))/diff(ax.XLim);
 fy = @(y) p(2) + p(4)*(y - ax.YLim(1))/diff(ax.YLim);
