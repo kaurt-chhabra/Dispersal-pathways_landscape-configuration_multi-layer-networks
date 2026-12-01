@@ -63,7 +63,7 @@ U = U(:,order);
 Ui = Ui(order,:);
 alpha = alpha(order);
 
-slow = find(abs(alpha) >= 1e-6);           % leave out the zero mode of each layer
+slow = find(abs(alpha) >= 1e-6);           
 slow = slow(1:min(nSlow,N));
 Theta = Ui*net.Sinter*U;
 T = Theta(slow,slow);
