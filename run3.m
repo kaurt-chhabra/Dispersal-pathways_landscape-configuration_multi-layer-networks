@@ -84,9 +84,7 @@ end
 end
 
 function [Wcol,Wrec,Hyst] = thresholds(W,Xd,Xr)
-% A jump is a change between two successive stress values larger than 15% of the
-% largest change on that curve. Wcol is the last jump of the degradation curve and
-% Wrec the first jump of the restoration curve.
+
 Wmid = (W(1:end-1) + W(2:end))/2;
 
 d = abs(diff(Xd));
