@@ -160,7 +160,7 @@ switch type
                 p = deg(1:new-1)/sum(deg(1:new-1));
                 j = find(cumsum(p) >= rand(s),1);
                 if ~ismember(j,targets)
-                    targets(end+1) = j; %#ok<AGROW>
+                    targets(end+1) = j; 
                 end
             end
             A(new,targets) = 1;
