@@ -4,8 +4,8 @@ This repository contains codes to generate data and figures for the manuscript e
 The code uses these tools
 
 - MATLAB (tested with R2025b)
-- Optimization Toolbox (`fsolve`, used in `run5.m`)
-- Parallel Computing Toolbox (used by `run3.m`, `run4.m` and `run5.m`)
+- Optimization Toolbox (`fsolve`)
+- Parallel Computing Toolbox 
 
 ## Files/ codes description
 
