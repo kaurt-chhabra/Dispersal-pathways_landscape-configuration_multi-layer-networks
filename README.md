@@ -17,13 +17,13 @@ The file `main.m` runs the simulation that sets up the model and calls other fil
 
 The file `common.mat` holds the parameters (`par`), the replicate networks (`nets`) and the perturbed patches (`pert`), and it is used by all the other scripts.
 
-For Fig. 2, `fig2_data.mat` (genrated from `run2.m`) stores the mean biomass after degradation (`Xdeg`) and after restoration (`Xres`) for each combination of ε, *D* and *W*, in that order.
+For Fig. 2, `fig2_data.mat` (generated from `run2.m`) stores the mean biomass after degradation (`Xdeg`) and after restoration (`Xres`) for each combination of ε, *D* and *W*, in that order.
 
-For Fig. 3, `fig3_data.mat` (genrated from `run3.m`) stores the collapse threshold (`Wcol`), the recovery threshold (`Wrec`) and the hysteresis area (`Hyst`). Their dimensions are replicate, topology, ε and *D*. The response curves `Xdeg` and `Xres` are saved in the same file and have *W* as a fifth dimension.
+For Fig. 3, `fig3_data.mat` (generated from `run3.m`) stores the collapse threshold (`Wcol`), the recovery threshold (`Wrec`) and the hysteresis area (`Hyst`). Their dimensions are replicate, topology, ε and *D*. The response curves `Xdeg` and `Xres` are saved in the same file and have *W* as a fifth dimension.
 
-For Fig. 4, `fig4_data.mat` (genrated from `run4.m`) stores the degradation vulnerability (`Vdeg`) and the restoration effectiveness (`Eres`), again ordered as replicate, topology, ε and *D*.
+For Fig. 4, `fig4_data.mat` (generated from `run4.m`) stores the degradation vulnerability (`Vdeg`) and the restoration effectiveness (`Eres`), again ordered as replicate, topology, ε and *D*.
 
-For Fig. 5, `fig5_data.mat` (genrated from `run5.m`) stores the sensitivity ratio (`chi`), the variation of biomass across patches (`CV`) and the linear resilience (`Rlin`), all ordered as replicate, topology, ε and *D*. The mode-mixing fraction (`ThetaOff`) depends only on replicate and topology.
+For Fig. 5, `fig5_data.mat` (generated from `run5.m`) stores the sensitivity ratio (`chi`), the variation of biomass across patches (`CV`) and the linear resilience (`Rlin`), all ordered as replicate, topology, ε and *D*. The mode-mixing fraction (`ThetaOff`) depends only on replicate and topology.
 
 Wherever topology is a dimension, the order is grid, random, scale-free.
 
