@@ -31,6 +31,8 @@ The grid values (`W`, `epsv`, `Dv`, `epsMap`, `DMap`, `epsCurve`, `DCurve`) are 
 
 Networks and perturbed patches are generated from fixed random seeds (`par.seed`), so every run uses the same ones.
 
+The code for the supplementary figures (Figs. S1.1-S1.7) is in the folder `supplementary/`; see the `README.md` in that folder.
+
 ## Licence
 
 Code: MIT licence (see `LICENSE`). Data (files in `data/`): CC BY 4.0.
